@@ -1,5 +1,7 @@
 # Do LLMs Learn Reasoning Ability in Reinforcement Post-Training?
 
+This is my final project working with other 2 students of CSCI 5980 AI for Sequential Decision Making, and the original source repository is https://github.umn.edu/wan02578/OLMo-Post-Training
+
 This project investigates whether reinforcement learning (RL) post-training genuinely improves reasoning ability in large language models, or mainly reshapes the output distribution over existing reasoning paths.
 
 We compare supervised fine-tuned (SFT) and RL post-trained variants of OLMo2 and DeepSeek-Math models across mathematical reasoning, coding, commonsense reasoning, and instruction-following benchmarks.
